@@ -1,0 +1,13 @@
+{
+  "name": "docforge",
+  "version": "1.0.0",
+  "description": "Turn a folder of Markdown files into a fast, searchable static documentation site. Zero dependencies.",
+  "type": "module",
+  "bin": { "docforge": "src/build.js" },
+  "scripts": {
+    "build": "node src/build.js",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=20" },
+  "license": "MIT"
+}
